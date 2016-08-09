@@ -8,8 +8,6 @@
 [Planning of the Release](#planning)  
 [Description](#description)  
 [Definition of specifications](#specifications)  
-[Implementation slot](#implementation)  
-[Testing slot](#testing)  
 [Future Releases](#future)  
 
 
