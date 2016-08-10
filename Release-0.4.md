@@ -1,1 +1,64 @@
-Release
+| Project DKT |        |
+| ------------- |:-------------:| 
+| Version | 0.4 | 
+| Expected Date of Release | 05.10.2016 | 
+| Final Date of Release | XX.XX.XXXX | 
+
+## Table of Contents  
+[Planning of the Release](#planning)  
+[Description](#description)  
+[Definition of specifications](#specifications)  
+[Maven Artifacts](#artifacts)  
+[Future Releases](#future)  
+
+
+<a name="planning"/>
+## Planning of the Release
+
+| Task          | Starting Date | Ending Date  |
+| ------------- |:-------------:| ------------:|
+| Definition of specifications     | 10.08.2016 | 24.08.2016 |
+| Implementation      | 10.08.2016      |   28.09.2016 |
+| Testing | 29.09.2016      |    05.10.2016 |
+
+<a name="description"/>
+## Description of the Release
+
+This is the fourth release of code in the DKT project. The main goal of this fourth release is to go a step further and add new services that combine basic functionalities such as Hypertext Linking or Semantic Storytelling. Besides, it will also add some features to the currently available services.
+
+<a name="specifications"/>
+### Definition of specifications
+The specifications for this release are divided into two types: related to new services and related to available services.
+
+* Generation of new services:
+ * 
+ * 
+ * 
+
+* Improvements on available systems: 
+ * DKTCommon: 
+ * e-NLP: 
+ * e-Clustering: 
+ * e-SMT:
+ * e-Sesame: 
+ * e-Feedback: 
+ * DocumentStorage: 
+
+<a name="artifacts"/>
+## Maven Artifcats Version
+
+| Service       |   Maven Artifact  | 
+| ------------- |:-----------------:|
+| GroupId   |      | 
+| Version   |  |
+| ArtifactId   |  |
+
+
+<a name="future"/>
+## Future Releases
+
+|               |   Next Release  | 
+| ------------- |:-------------:|
+| Version     | 0.5 | 
+| Date        | 30.11.2016 |
+
