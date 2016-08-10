@@ -33,7 +33,7 @@ The specifications for this release are divided into two types: related to new s
  * DKTCommon: adding functionality for handling NIF collection (i.e. adding more annotation types)
  * e-NLP: bug fixing and error messages improvements. Adding usage logging.
  * e-Clustering: bug fixing and error messages improvements. Adding usage logging.
- * e-SMT: 
+ * e-SMT: adding new language pairs, improved accuracy, document translation, and functionalities for tokenisation and casing. 
  * e-Sesame: adding more tests and solving some bugs with input parameter values. Error messages improvement and usage logging.
 
 * Generation of new services:
