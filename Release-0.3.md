@@ -8,6 +8,7 @@
 [Planning of the Release](#planning)  
 [Description](#description)  
 [Definition of specifications](#specifications)  
+[Maven Artifacts](#artifacts)  
 [Future Releases](#future)  
 
 
@@ -40,7 +41,7 @@ The specifications for this release are divided into two types: related to new s
  * e-Feedback: increasing the scope of allowed interactions to several other services.
  * DocumentStorage: Initial release with collection and document management (in NIF format).
 
-<a name="versions"/>
+<a name="artifacts"/>
 ## Maven Artifcats Version
 
 | Service       |   Maven Artifact  | 
