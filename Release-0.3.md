@@ -2,7 +2,7 @@
 | ------------- |:-------------:| 
 | Version | 0.3 | 
 | Expected Date of Release | 10.08.2016 | 
-| Final Date of Release | XX.XX.XXXX | 
+| Final Date of Release | 10.08.2016 | 
 
 ## Table of Contents  
 [Planning of the Release](#planning)  
@@ -31,13 +31,30 @@ The specifications for this release are divided into two types: related to new s
 
 * Improvements on available systems: 
  * DKTCommon: adding functionality for handling NIF collection (i.e. adding more annotation types)
- * all endpoints: added various intelligible error messages in wrong use case/incorrect parameter specification scenarios
+ * e-NLP: bug fixing and error messages improvements. Adding usage logging.
+ * e-Clustering: bug fixing and error messages improvements. Adding usage logging.
+ * e-SMT: 
+ * e-Sesame: adding more tests and solving some bugs with input parameter values. Error messages improvement and usage logging.
 
 * Generation of new services:
- * e-Feedback: increasing the scope of allowed interactions to several other services
- * e-Sesame: TODO
+ * e-Feedback: increasing the scope of allowed interactions to several other services.
+ * DocumentStorage: Initial release with collection and document management (in NIF format).
 
+<a name="versions"/>
+## Maven Artifcats Version
 
+| Service       |   Maven Artifact  | 
+| ------------- |:-----------------:|
+| GroupId   | de.dkt     | 
+| Version   | 0.3 |
+| ArtifactId   | DKTCommon |
+|    | e-NLP |
+|    | e-Clustering |
+|    | e-SMT |
+|    | e-Logging |
+|    | e-Sesame |
+|    | DocumentStorage |
+|    | DktBrokerStandalone |
 
 <a name="future"/>
 ## Future Releases
