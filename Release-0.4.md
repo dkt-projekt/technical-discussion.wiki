@@ -47,9 +47,9 @@ The specifications for this release are divided into two types: related to new s
 
 | Service       |   Maven Artifact  | 
 | ------------- |:-----------------:|
-| GroupId   |      | 
-| Version   |  |
-| ArtifactId   |  |
+| GroupId       |   de.dkt          | 
+| Version       |  |
+| ArtifactId    |  |
 
 
 <a name="future"/>
