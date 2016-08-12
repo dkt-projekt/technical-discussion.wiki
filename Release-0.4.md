@@ -31,9 +31,7 @@ This is the fourth release of code in the DKT project. The main goal of this fou
 The specifications for this release are divided into two types: related to new services and related to available services.
 
 * Generation of new services:
- * 
- * 
- * 
+ * e-Lucene: for allowing full-text document indexing and searching.
 
 * Improvements on available systems: 
  * DKTCommon: 
