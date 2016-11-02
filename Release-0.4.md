@@ -2,7 +2,7 @@
 | ------------- |:-------------:| 
 | Version | 0.4 | 
 | Expected Date of Release | 05.10.2016 | 
-| Final Date of Release | XX.XX.XXXX | 
+| Final Date of Release | 02.11.2016 | 
 
 ## Table of Contents  
 [Planning of the Release](#planning)  
@@ -20,6 +20,7 @@
 | Definition of specifications     | 10.08.2016 | 24.08.2016 |
 | Implementation      | 10.08.2016      |   28.09.2016 |
 | Testing | 29.09.2016      |    05.10.2016 |
+| Postponed | Due to DKT16      |    02/03.11.2016 |
 
 <a name="description"/>
 ## Description of the Release
@@ -32,15 +33,18 @@ The specifications for this release are divided into two types: related to new s
 
 * Generation of new services:
  * e-Lucene: for allowing full-text document indexing and searching.
+ * e-CorefResolution: annotation coreference resolution in text.
+ * e-Summarization: 
 
 * Improvements on available systems: 
  * DKTCommon: 
  * e-NLP: 
  * e-Clustering: 
  * e-SMT:
- * e-Sesame: 
  * e-Feedback: 
  * DocumentStorage: 
+ * e-Sesame: It has not been released because the semantic / triple storage has been changed for a selfcontained virtuoso server.
+
 
 <a name="artifacts"/>
 ## Maven Artifcats Version
@@ -48,8 +52,17 @@ The specifications for this release are divided into two types: related to new s
 | Service       |   Maven Artifact  | 
 | ------------- |:-----------------:|
 | GroupId       |   de.dkt          | 
-| Version       |  |
-| ArtifactId    |  |
+| Version       |   0.4             |
+| ArtifactId    | DKTCommon     |
+|               |e-NLP|
+|               |e-smt|
+|               |e-CorefResolution|
+|               |e-Clustering|
+|               |e-lucene|
+|               |e-feedback|
+|               |e-summarisation|
+|               |DocumentStorage|
+|               |DktBroker-standalone|
 
 
 <a name="future"/>
@@ -58,5 +71,5 @@ The specifications for this release are divided into two types: related to new s
 |               |   Next Release  | 
 | ------------- |:-------------:|
 | Version     | 0.5 | 
-| Date        | 30.11.2016 |
+| Date        | 28.12.2016 |
 
