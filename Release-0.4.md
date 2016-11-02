@@ -2,7 +2,7 @@
 | ------------- |:-------------:| 
 | Version | 0.4 | 
 | Expected Date of Release | 05.10.2016 | 
-| Final Date of Release | 02.11.2016 | 
+| Final Date of Release | 02/03.11.2016 | 
 
 ## Table of Contents  
 [Planning of the Release](#planning)  
