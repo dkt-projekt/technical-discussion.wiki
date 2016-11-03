@@ -1,1 +1,58 @@
-Release 0.5
+| Project DKT |        |
+| ------------- |:-------------:| 
+| Version | 0.5 | 
+| Expected Date of Release | 11.01.2017 | 
+| Final Date of Release | xxx | 
+
+## Table of Contents  
+[Planning of the Release](#planning)  
+[Description](#description)  
+[Definition of specifications](#specifications)  
+[Maven Artifacts](#artifacts)  
+[Future Releases](#future)  
+
+
+<a name="planning"/>
+## Planning of the Release
+
+| Task          | Starting Date | Ending Date  |
+| ------------- |:-------------:| ------------:|
+| Definition of specifications     | 03.11.2016 | 16.11.2016 |
+| Implementation      | 09.11.2016      |   04.01.2017 |
+| Testing | 28.12.2016      |    10.01.2017 |
+
+<a name="description"/>
+## Description of the Release
+
+This is the fifth release of code in the DKT project. The main goal of this fifth release is to go a step further and add new services that combine basic functionalities such as Hypertext Linking or Semantic Storytelling. Besides, it will add some features to the currently available services.
+
+<a name="specifications"/>
+### Definition of specifications
+The specifications for this release are divided into two types: related to new services and related to available services.
+
+* Generation of new services:
+ * Hyperlinking of Documents: service that will generate numeric values determining the .
+ * Timelining: service that will allow the generation of a timelined result based on a collection of documents. It will include the ability to make a fine grained timeline that includes from documents to individual entities.
+ * Semantic Storytelling: only a first approach (baseline) will be include, but will have the functionality to generate semantic stories based on the semantic information processed by the pipelines.
+
+* Improvements on available systems: 
+
+
+<a name="artifacts"/>
+## Maven Artifcats Version
+
+| Service       |   Maven Artifact  | 
+| ------------- |:-----------------:|
+| GroupId       |   de.dkt          | 
+| Version       |   0.5             |
+| ArtifactId    |      |
+
+
+<a name="future"/>
+## Future Releases
+
+|               |   Next Release  | 
+| ------------- |:-------------:|
+| Version     | 0.6 | 
+| Date        | 22.02.2017 |
+
