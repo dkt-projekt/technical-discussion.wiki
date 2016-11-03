@@ -40,7 +40,7 @@ The specifications for this release are divided into two types: related to new s
  * DKTCommon: Support for the increased number of different annotations offered by the individual endpoints.
  * e-NLP: Endpoint to suggest entity candidates in an uploaded text.
  * e-Clustering: adding the management of nif collections isntead of only accepting ARFF files.
- * e-SMT:
+ * e-SMT: improved models, cross-lingual alignments
  * e-Feedback: creating a new DDBB and storing more information related to interactions.
  * DocumentStorage: ??Adding Pipelining and Virtuoso storage.??
  * e-Sesame: It has not been released because the semantic / triple storage has been changed for a selfcontained virtuoso server.
