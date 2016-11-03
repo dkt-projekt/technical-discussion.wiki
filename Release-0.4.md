@@ -34,7 +34,7 @@ The specifications for this release are divided into two types: related to new s
 * Generation of new services:
  * e-Lucene: for allowing full-text document indexing and searching.
  * e-CorefResolution: annotation coreference resolution in text.
- * e-Summarization: 
+ * e-Summarization: single-document summarisation in English, German, Spanish (1st version)
 
 * Improvements on available systems: 
  * DKTCommon: 
