@@ -25,7 +25,7 @@
 <a name="description"/>
 ## Description of the Release
 
-This is the fourth release of code in the DKT project. The main goal of this fourth release is to go a step further and add new services that combine basic functionalities such as Hypertext Linking or Semantic Storytelling. Besides, it will also add some features to the currently available services.
+This is the fourth release of code in the DKT project. The main goal of this fourth release is to go a step further and add new services that combine basic functionalities such as Hypertext Linking or Semantic Storytelling. Besides, it will add some features to the currently available services.
 
 <a name="specifications"/>
 ### Definition of specifications
@@ -33,12 +33,12 @@ The specifications for this release are divided into two types: related to new s
 
 * Generation of new services:
  * e-Lucene: for allowing full-text document indexing and searching.
- * e-CorefResolution: annotation coreference resolution in text.
+ * e-CorefResolution: annotation of coreference mentions in text.
  * e-Summarization: single-document summarisation in English, German, Spanish (1st version)
 
 * Improvements on available systems: 
- * DKTCommon: 
- * e-NLP: 
+ * DKTCommon: Support for the increased number of different annotations offered by the individual endpoints.
+ * e-NLP: Endpoint to suggest entity candidates in an uploaded text.
  * e-Clustering: 
  * e-SMT:
  * e-Feedback: 
