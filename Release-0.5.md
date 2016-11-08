@@ -1,7 +1,7 @@
 | Project DKT |        |
 | ------------- |:-------------:| 
 | Version | 0.5 | 
-| Expected Date of Release | 11.01.2017 | 
+| Expected Date of Release | 18.01.2017 | 
 | Final Date of Release | xxx | 
 
 ## Table of Contents  
@@ -18,8 +18,8 @@
 | Task          | Starting Date | Ending Date  |
 | ------------- |:-------------:| ------------:|
 | Definition of specifications     | 03.11.2016 | 16.11.2016 |
-| Implementation      | 09.11.2016      |   04.01.2017 |
-| Testing | 28.12.2016      |    10.01.2017 |
+| Implementation      | 09.11.2016      |   11.01.2017 |
+| Testing | 11.12.2016      |    18.01.2017 |
 
 <a name="description"/>
 ## Description of the Release
