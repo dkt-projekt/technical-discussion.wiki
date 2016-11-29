@@ -36,6 +36,8 @@ The specifications for this release are divided into two types: related to new s
  * Semantic Storytelling: only a first approach (baseline) will be include, but will have the functionality to generate semantic stories based on the semantic information processed by the pipelines.
 
 * Improvements on available systems: 
+- enabled setting the prefix (as a parameter) at various endpoints for individual documents
+- adding taIdentRef property to coref annotations (as requested in f2f meeting)
 
 
 <a name="artifacts"/>
