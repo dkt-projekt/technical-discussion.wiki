@@ -38,6 +38,7 @@ The specifications for this release are divided into two types: related to new s
 * Improvements on available systems: 
  * enabled setting the prefix (as a parameter) at various endpoints for individual documents
  * adding taIdentRef property to coref annotations (as requested in f2f meeting)
+ * adding `output-mode` parameter to e-nlp/suggestEntityCandidates endpoint to return NIF instead of list of terms (see https://github.com/dkt-projekt/e-NLP/blob/master/README.md)
 
 
 <a name="artifacts"/>
