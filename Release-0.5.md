@@ -31,9 +31,8 @@ This is the fifth release of code in the DKT project. The main goal of this fift
 The specifications for this release are divided into two types: related to new services and related to available services.
 
 * Generation of new services:
- * Hyperlinking of Documents: service that will generate numeric values determining the .
- * Timelining: service that will allow the generation of a timelined result based on a collection of documents. It will include the ability to make a fine grained timeline that includes from documents to individual entities.
- * Semantic Storytelling: only a first approach (baseline) will be include, but will have the functionality to generate semantic stories based on the semantic information processed by the pipelines.
+ * ???Timelining: service that will allow the generation of a timelined result based on a collection of documents. It will include the ability to make a fine grained timeline that includes from documents to individual entities.
+ * Semantic Storytelling: only a first approach (baseline) will be include, but will have the functionality to generate semantic stories based on the semantic information of the NIF documents.
 
 * Improvements on available systems: 
  * enabled setting the prefix (as a parameter) at various endpoints for individual documents
@@ -48,8 +47,15 @@ The specifications for this release are divided into two types: related to new s
 | ------------- |:-----------------:|
 | GroupId       |   de.dkt          | 
 | Version       |   0.5             |
-| ArtifactId    |      |
-
+| ArtifactId    |  DKTCommon    |
+|               |  e-Lucene   |
+|               |  e-NLP   |
+|               |  e-Clustering   |
+|               |  e-SMT   |
+|               |     |
+|               |     |
+|               |     |
+|               |   DKTBrokerStandAlone  |
 
 <a name="future"/>
 ## Future Releases
@@ -57,5 +63,5 @@ The specifications for this release are divided into two types: related to new s
 |               |   Next Release  | 
 | ------------- |:-------------:|
 | Version     | 0.6 | 
-| Date        | 22.02.2017 |
+| Date        | 15.03.2017 |
 
