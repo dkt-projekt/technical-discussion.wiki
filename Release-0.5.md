@@ -52,10 +52,17 @@ The specifications for this release are divided into two types: related to new s
 |               |  e-NLP   |
 |               |  e-Clustering   |
 |               |  e-SMT   |
-|               |     |
-|               |     |
-|               |     |
+|               |  e-SentimentAnalysis   |
+|               |  e-Summarization   |
+|               |  e-CorefResolution   |
+|               |  e-Feedback   |
+|               |  e-SemanticStorytelling |
 |               |   DKTBrokerStandAlone  |
+
+
+Forensic-Interface
+Data-Backend
+DocumentStorage
 
 <a name="future"/>
 ## Future Releases
