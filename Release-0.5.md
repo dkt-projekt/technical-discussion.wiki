@@ -57,7 +57,7 @@ The specifications for this release are divided into two types: related to new s
 |               |  DataBackend |
 |               |  e-SemanticStorytelling |
 |               |  e-Clustering   |
-
+|               |  DocumentStorage |
 
 ## Not Done Maven Artifacts Version
 
@@ -66,7 +66,6 @@ The specifications for this release are divided into two types: related to new s
 | GroupId       |   de.dkt          | 
 | Version       |   0.5             |
 | ArtifactId    |      |
-|               |  DocumentStorage |
 |               |  e-SMT   |
 |               |  e-Summarization   |
 |               |   DKTBrokerStandAlone  |
