@@ -41,7 +41,7 @@ The specifications for this release are divided into two types: related to new s
 
 
 <a name="artifacts"/>
-## Maven Artifcats Version
+## Maven Artifacts Version
 
 | Service       |   Maven Artifact  | 
 | ------------- |:-----------------:|
@@ -50,19 +50,27 @@ The specifications for this release are divided into two types: related to new s
 | ArtifactId    |  DKTCommon    |
 |               |  e-Lucene   |
 |               |  e-NLP   |
-|               |  e-Clustering   |
-|               |  e-SMT   |
 |               |  e-SentimentAnalysis   |
-|               |  e-Summarization   |
 |               |  e-CorefResolution   |
+|               |  e-ParrotLinkedData |
 |               |  e-Feedback   |
+|               |  DataBackend |
 |               |  e-SemanticStorytelling |
+|               |  e-Clustering   |
+
+
+## Not Done Maven Artifacts Version
+
+| Service       |  Not done Maven Artifacts  | 
+| ------------- |:-----------------:|
+| GroupId       |   de.dkt          | 
+| Version       |   0.5             |
+| ArtifactId    |      |
+|               |  DocumentStorage |
+|               |  e-SMT   |
+|               |  e-Summarization   |
 |               |   DKTBrokerStandAlone  |
 
-
-Forensic-Interface
-Data-Backend
-DocumentStorage
 
 <a name="future"/>
 ## Future Releases
