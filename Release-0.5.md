@@ -67,5 +67,5 @@ The specifications for this release are divided into two types: related to new s
 |               |   Next Release  | 
 | ------------- |:-------------:|
 | Version     | 0.6 | 
-| Date        | 15.03.2017 |
+| Date        | 29.03.2017 |
 
