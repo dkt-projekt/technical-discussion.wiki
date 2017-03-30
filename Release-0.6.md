@@ -13,6 +13,7 @@
 
 
 <a name="planning"/>
+
 ## Planning of the Release
 
 | Task          | Starting Date | Ending Date  |
@@ -22,18 +23,22 @@
 | Testing | 11.12.2016      |    18.01.2017 |
 
 <a name="description"/>
-## Description of the Release
 
+## Description of the Release
+This release contains no new functionality but only minor fixes.
 
 <a name="specifications"/>
+
 ### Definition of specifications
 The specifications for this release are divided into two types: related to new services and related to available services.
 
 * Generation of new services:
 
 * Improvements on available systems: 
+Minor bug fixes.
 
 <a name="artifacts"/>
+
 ## Maven Artifacts Version
 
 | Service       |   Maven Artifact  | 
@@ -57,6 +62,7 @@ The specifications for this release are divided into two types: related to new s
 
 
 <a name="future"/>
+
 ## Future Releases
 
 |               |   Next Release  | 
