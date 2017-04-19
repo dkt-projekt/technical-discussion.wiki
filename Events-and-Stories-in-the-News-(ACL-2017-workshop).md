@@ -1,0 +1,1 @@
+- Workshop website: https://sites.google.com/site/eventsandstoriesinthenews/shared-annotation-task
