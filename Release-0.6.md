@@ -68,5 +68,5 @@ Minor bug fixes.
 |               |   Next Release  | 
 | ------------- |:-------------:|
 | Version     | 0.7 | 
-| Date        | 14.06.2017 |
+| Date        | 07.06.2017 |
 
